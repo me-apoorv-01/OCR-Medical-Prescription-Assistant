@@ -1,0 +1,26 @@
+{
+  "paracetamol": {
+    "aliases": ["acetaminophen"],
+    "use": "Pain and fever relief",
+    "max_dose_mg": 4000,
+    "interactions": []
+  },
+  "amoxicillin": {
+    "aliases": ["amox"],
+    "use": "Antibiotic for bacterial infections",
+    "max_dose_mg": 3000,
+    "interactions": []
+  },
+  "ibuprofen": {
+    "aliases": ["brufen"],
+    "use": "NSAID pain reliever",
+    "max_dose_mg": 2400,
+    "interactions": ["aspirin"]
+  },
+  "aspirin": {
+    "aliases": [],
+    "use": "Blood thinner + pain relief",
+    "max_dose_mg": 4000,
+    "interactions": ["ibuprofen"]
+  }
+}
